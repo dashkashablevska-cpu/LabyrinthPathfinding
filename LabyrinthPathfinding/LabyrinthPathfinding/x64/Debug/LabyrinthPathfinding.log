@@ -1,0 +1,9 @@
+﻿  AStarPathfinder.cpp
+C:\Users\Admin\Desktop\LabyrinthPathfinding\LabyrinthPathfinding\AStarPathfinder.cpp(50,14): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Admin\Desktop\LabyrinthPathfinding\LabyrinthPathfinding\AStarPathfinder.cpp(51,14): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Admin\Desktop\LabyrinthPathfinding\LabyrinthPathfinding\AStarPathfinder.cpp(114,48): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  MyForm.cpp
+  main.cpp
+  Создание кода...
+  AStarPathfinder.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  LabyrinthPathfinding.vcxproj -> C:\Users\Admin\Desktop\LabyrinthPathfinding\x64\Debug\LabyrinthPathfinding.exe

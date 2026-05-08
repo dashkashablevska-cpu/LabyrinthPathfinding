@@ -1,0 +1,6 @@
+C:\Users\Admin\Desktop\LabyrinthPathfinding\LabyrinthPathfinding\x64\Debug\LabyrinthPathfinding.vcxproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\LabyrinthPathfinding\LabyrinthPathfinding\x64\Debug\LabyrinthPathfinding.MyForm.resources
+C:\Users\Admin\Desktop\LabyrinthPathfinding\LabyrinthPathfinding\x64\Debug\LabyrinthPathfinding.vcxproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Курсова 1\LabyrinthPathfinding\LabyrinthPathfinding\x64\Debug\LabyrinthPathfinding.vcxproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Курсова 1\LabyrinthPathfinding\LabyrinthPathfinding\x64\Debug\LabyrinthPathfinding.MyForm.resources
+C:\Users\Admin\Desktop\Курсова 1\LabyrinthPathfinding\LabyrinthPathfinding\x64\Debug\LabyrinthPathfinding.vcxproj.GenerateResource.cache
